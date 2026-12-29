@@ -2,7 +2,7 @@
 
 [Descargar Alex Mobilator 1.3.0.6 para Windows](https://raw.githubusercontent.com/daysite/movilador/main/Alex-Mobilator-Windows-x64.zip)
 
-El lanzador Alex Mobilator lleva el icono azul y abre el ejecutable de Juansekill sin modificar. La interfaz interna conserva la marca original. La verificación sigue activa. No se ha probado en Windows.
+Edición personalizada de la aplicación de Juansekill. La A azul identifica el lanzador y la aplicación interna. Se cambiaron los textos principales, las imágenes de marca y el aviso de copia modificada. La comprobación permanece activa y el aviso puede aparecer. Se conservan los créditos legales, servicios externos y enlaces originales. No se ha probado en Windows.
 
 ## Inicio rápido
 
