@@ -2,11 +2,11 @@
 
 [Descargar Alex Mobilator 1.3.0.6 para Windows](https://raw.githubusercontent.com/daysite/movilador/main/Alex-Mobilator-Windows-x64.zip)
 
-Paquete personalizado del movilador de Juansekill. Se editaron directamente textos del ejecutable, incluidos títulos, avisos y traducciones, sin recompilarlo. Persisten nombres técnicos, rutas, créditos y recursos originales. No se ha probado en Windows. Una actualización del fabricante puede restaurar la marca original.
+El lanzador Alex Mobilator lleva el icono azul y abre el ejecutable de Juansekill sin modificar. La interfaz interna conserva la marca original. La verificación sigue activa. No se ha probado en Windows.
 
 ## Inicio rápido
 
-1. Descarga el ZIP del enlace anterior, elige **Extraer todo** y abre la carpeta extraída. Mantén juntos el EXE, `assets` y `requerimientos`.
+1. Descarga el ZIP del enlace anterior, elige **Extraer todo** y abre la carpeta extraída. Usa una carpeta nueva. Mantén juntos Alex Mobilator.exe y la carpeta Aplicacion.
 2. Verifica el origen y analiza la carpeta con Seguridad de Windows. Si aparece una alerta, detente y revisa el motivo. Mantén activadas las protecciones.
 3. Abre **Alex Mobilator.exe**. Según la documentación del programa, Visual C++ viene incluido. No necesitas instalar Rust, Java ni herramientas de desarrollo.
 
