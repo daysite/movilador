@@ -2,7 +2,7 @@
 
 [Descargar Alex Mobilator 1.3.0.6 para Windows](https://github.com/daysite/movilador/releases/download/v1.3.0.6/Alex-Mobilator-Windows-x64.zip)
 
-Paquete personalizado del movilador de Juansekill. El ejecutable distribuido conserva los bytes y la interfaz del original. Alex es el nombre del paquete, del archivo principal y de las copias de estudio. Los nombres internos, logos, avisos y dependencias originales pueden seguir apareciendo. No se ha probado en Windows.
+Paquete personalizado del movilador de Juansekill. Se editaron directamente textos del ejecutable, incluidos títulos, avisos y traducciones, sin recompilarlo. Persisten nombres técnicos, rutas, créditos y recursos originales. No se ha probado en Windows. Una actualización del fabricante puede restaurar la marca original.
 
 ## Inicio rápido
 
