@@ -1,12 +1,12 @@
 # Alex Mobilator · Windows x64
 
-[Descargar Alex Mobilator 1.3.0.6 para Windows](https://github.com/daysite/movilador/releases/download/v1.3.0.6/Alex-Mobilator-Windows-x64.zip)
+[Descargar Alex Mobilator 1.3.0.6 para Windows](https://raw.githubusercontent.com/daysite/movilador/main/Alex-Mobilator-Windows-x64.zip)
 
 Paquete personalizado del movilador de Juansekill. Se editaron directamente textos del ejecutable, incluidos títulos, avisos y traducciones, sin recompilarlo. Persisten nombres técnicos, rutas, créditos y recursos originales. No se ha probado en Windows. Una actualización del fabricante puede restaurar la marca original.
 
 ## Inicio rápido
 
-1. Descarga el ZIP de la versión, elige **Extraer todo** y abre la carpeta extraída. Mantén juntos el EXE, `assets` y `requerimientos`.
+1. Descarga el ZIP del enlace anterior, elige **Extraer todo** y abre la carpeta extraída. Mantén juntos el EXE, `assets` y `requerimientos`.
 2. Verifica el origen y analiza la carpeta con Seguridad de Windows. Si aparece una alerta, detente y revisa el motivo. Mantén activadas las protecciones.
 3. Abre **Alex Mobilator.exe**. Según la documentación del programa, Visual C++ viene incluido. No necesitas instalar Rust, Java ni herramientas de desarrollo.
 
@@ -27,4 +27,4 @@ Paquete personalizado del movilador de Juansekill. Se editaron directamente text
 
 [Índice de funciones](recuperado/LEEME.md) · [Java de Android](recuperado/android/sources/alex) · [Scripts de estudio](recuperado/estudio)
 
-El repositorio contiene una recuperación parcial con nombres adaptados. No incluye el proyecto Rust original ni permite recompilar el EXE. Las rutas y los identificadores de estudio se han renombrado y pueden diferir de los del binario. Los scripts adaptados son solo para lectura. Los componentes originales necesarios para iniciar el programa se distribuyen en el ZIP de la versión. Se conservan los derechos de Juansekill y de los respectivos proveedores.
+El repositorio contiene una recuperación parcial con nombres adaptados. No incluye el proyecto Rust original ni permite recompilar el EXE. Las rutas y los identificadores de estudio se han renombrado y pueden diferir de los del binario. Los scripts adaptados son solo para lectura. Los componentes originales necesarios para iniciar el programa se distribuyen en el ZIP del enlace anterior. Se conservan los derechos de Juansekill y de los respectivos proveedores.
